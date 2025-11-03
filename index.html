@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Dedication</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Set the default font to Inter and ensure full height */
+        body {
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f3f4f6; /* Light gray background */
+        }
+    </style>
+</head>
+<body>
+    <!-- Main container centered on the screen -->
+    <div class="p-8 max-w-xl mx-auto bg-white shadow-xl rounded-xl text-center">
+        <!-- The dedicated message -->
+        <p class="text-3xl sm:text-4xl font-extrabold text-gray-800 tracking-tight">
+            This website was made by Rudraa Ganar for Rahul Ganar
+        </p>
+        
+        <!-- Subtle details -->
+        <p class="mt-4 text-lg text-gray-500 font-medium">
+            A small token of appreciation.
+        </p>
+    </div>
+
+    <script>
+        // Use a placeholder for the Inter font if needed, though Tailwind generally defaults to system fonts which look good.
+        tailwind.config = {
+          theme: {
+            extend: {
+              fontFamily: {
+                sans: ['Inter', 'sans-serif'],
+              },
+            }
+          }
+        }
+    </script>
+</body>
+</html>
